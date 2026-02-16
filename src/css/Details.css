@@ -1,0 +1,33 @@
+.detailsMain {
+	height: 100%;
+	width: 100%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	backdrop-filter: blur(3px);
+}
+.detailsDiv {
+	background: var(--card-bg);
+	width: max-content;
+	padding: 1.2rem;
+	border-radius: 1.2rem;
+	position: relative;
+	border: 1px solid hsl(from var(--card-bg) h s calc(l + 10));
+}
+.detailsClose {
+	position: absolute;
+	top: -0.8rem;
+	right: -0.8rem;
+	border: none;
+	width: 2rem;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	text-align: center;
+}
+.detailsContent {
+	color: var(--text-primary);
+	margin-top: 1.2rem;
+}

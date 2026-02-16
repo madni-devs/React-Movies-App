@@ -1,0 +1,19 @@
+.error {
+	min-height: 100svh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+}
+.errorIcon {
+	color: var(--accent-secondary);
+	font-size: 8rem;
+	margin-bottom: 2rem;
+}
+.errorHeading {
+	color: var(--text-primary);
+}
+.errorParagraph {
+	color: var(--text-secondary);
+	margin-top: 1.2rem;
+}

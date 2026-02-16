@@ -1,0 +1,24 @@
+.searchDiv {
+	width: max-content;
+	margin: 0 auto 8rem auto;
+	padding: 0.8rem;
+	background: var(--text-primary);
+	border-radius: 1.6rem;
+	display: flex;
+	align-items: center;
+	justify-content: start;
+	gap: 1.2rem;
+}
+.fa-search {
+	font-size: 1.6rem;
+}
+.searchBar {
+	border: none;
+	outline: none;
+	font-weight: 600;
+	letter-spacing: 0.01rem;
+	background: var(--text-primary);
+}
+.searchBar::placeholder {
+	color: var(--text-secondary);
+}

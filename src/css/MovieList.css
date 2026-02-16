@@ -1,0 +1,27 @@
+.movieList {
+	padding: 0.8rem;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+	grid-template-rows: repeat(auto-fit, minmax(15rem, 1fr));
+	gap: 1.6rem;
+}
+.movieNotFound {
+	margin-top: 8rem;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+}
+.fa-circle-exclamation {
+	color: var(--accent-secondary);
+	font-size: 4rem;
+	margin-bottom: 2rem;
+}
+.notFoundHeading {
+	color: var(--text-primary);
+}
+.notFoundParagraph {
+	color: var(--text-secondary);
+	margin-top: 1.2rem;
+}

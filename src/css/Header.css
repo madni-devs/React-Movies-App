@@ -1,0 +1,18 @@
+header {
+	width: 100%;
+	padding: 0.8rem;
+	margin-bottom: 4rem;
+}
+.heading {
+	font-size: 1.6rem;
+	font-weight: 700;
+	color: var(--text-primary);
+}
+.notLiked {
+	font-size: 2.4rem;
+	color: var(--text-primary);
+}
+.likeBtn {
+	font-size: 2.4rem;
+	color: var(--accent-primary);
+}
