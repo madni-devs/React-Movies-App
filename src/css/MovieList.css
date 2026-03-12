@@ -4,6 +4,17 @@
 	grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
 	grid-template-rows: repeat(auto-fit, minmax(15rem, 1fr));
 	gap: 1.6rem;
+	animation: fade 0.3s ease;
+}
+@keyframes fade {
+	from {
+		opacity: 0;
+		transform: translateY(10px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }
 .movieNotFound {
 	margin-top: 8rem;
@@ -13,7 +24,7 @@
 	justify-content: center;
 	flex-direction: column;
 }
-.fa-circle-exclamation {
+.icon {
 	color: var(--accent-secondary);
 	font-size: 4rem;
 	margin-bottom: 2rem;

@@ -15,6 +15,9 @@
 	#root {
 		padding-inline: 2.4rem;
 	}
+	.trailerContainer {
+		margin-inline: -2.4rem;
+	}
 }
 @media (width > 1100px) {
 	html {
@@ -24,6 +27,9 @@
 		padding: 3.6rem;
 	}
 	#root {
-		padding-inline: 4.6rem;
+		padding-inline: 4.8rem;
+	}
+	.trailerContainer {
+		margin-inline: -4.8rem;
 	}
 }

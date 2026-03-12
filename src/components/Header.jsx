@@ -1,27 +1,20 @@
 import "../css/Header.css";
 import { FaHeart } from "react-icons/fa";
-import { useState, useRef } from "react";
+import { useState } from "react";
+import { NavLink, useLocation } from "react-router-dom";
 
-function Header({ open, setOpen }) {
-	const heartRef = useRef(null);
-
-	function goToLikePage() {
-		const curOpen = !open;
-		setOpen(curOpen);
-		if (curOpen) {
-			heartRef.current.classList.add("likeBtn");
-		} else {
-			heartRef.current.classList.remove("likeBtn");
-		  
-		}
-	}
+function Header({ fav }) {
+	const location = useLocation();
+	const isFavPage = location.pathname === "/favourite";
 
 	return (
 		<header className="spaceBetween">
 			<p className="heading">MoviesApp</p>
-			<a className="favouritePageBtn" onClick={goToLikePage}>
-				<FaHeart size={25} className="notLiked" ref={heartRef} />
-			</a>
+			<NavLink to={isFavPage ? "/" : "/favourite"}>
+				<div className="heart-wrapper" >
+				<FaHeart size={25} className={isFavPage ? "heart active" : "heart"} />
+				{fav.length > 0 && <span className="badge">{fav.length}</span>}
+			</div></NavLink>
 		</header>
 	);
 }

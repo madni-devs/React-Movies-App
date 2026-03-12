@@ -1,9 +1,10 @@
 import "../css/SearchBar.css";
+import { HiSearch } from "react-icons/hi";
 
 function SearchBar({ search, setSearch }) {
 	return (
 		<div className="searchDiv">
-			<i className="fa-solid fa-search"></i>
+			<HiSearch className="searchIcon" />
 			<input
 				type="search"
 				className="searchBar"
